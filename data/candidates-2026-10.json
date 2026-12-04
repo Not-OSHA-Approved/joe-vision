@@ -74,6 +74,177 @@
         "listing": "https://www.landsearch.com/properties/164-melrose-landing-blvd-hawthorne-fl-32640/5593164",
         "googleMaps": "https://www.google.com/maps/search/?api=1&query=164+Melrose+Landing+Blvd+Hawthorne+FL+32640"
       }
+    },
+    {
+      "id": "JV-023",
+      "codename": "New Market 27-Pad Conversion",
+      "address": "280 Hillsboro Dr",
+      "city": "New Market",
+      "county": "Madison",
+      "price": 425000,
+      "acres": 5.66,
+      "latitude": 34.9333,
+      "longitude": -86.4399,
+      "score": 82,
+      "summary": "Seller reports 27 serviced pads and leases ending early 2027. RV conversion requires approval; northern Alabama is outside preferred Gulf Coast area.",
+      "utilities": "Reported water, power and septic at 27 pads",
+      "state": "AL",
+      "name": "New Market 27-Pad Conversion",
+      "listingStatus": "Advertised for sale; reviewed December 4, 2026",
+      "researchStage": "Preliminary screen",
+      "previousPrice": null,
+      "zoning": "Verify permitted RV use",
+      "floodZone": "Unknown",
+      "waterfront": "Not established",
+      "verdict": "INVESTIGATE — CONDITIONAL",
+      "moneyToday": "Verify actual income",
+      "buildability": "Verify approvals",
+      "destinationScore": 55,
+      "operationsScore": 85,
+      "expansionScore": 65,
+      "realityCheck": {
+        "confirmed": [
+          "Seller reports 27 serviced pads and leases ending early 2027. RV conversion requires approval; northern Alabama is outside preferred Gulf Coast area."
+        ],
+        "unknowns": [
+          "RV conversion approval",
+          "Utility capacity",
+          "Lease obligations"
+        ],
+        "dealKillers": [
+          "Prohibited RV use or inadequate infrastructure"
+        ],
+        "nextActions": [
+          "Contact broker for permits, site plan, financials and current availability"
+        ]
+      },
+      "verification": {
+        "listingReviewed": true,
+        "parcelIdentified": false,
+        "countyGisReviewed": false,
+        "zoningVerified": false,
+        "floodReviewed": false,
+        "utilitiesConfirmed": false,
+        "siteVisited": false
+      },
+      "links": {
+        "listing": "https://www.landsearch.com/properties/280-hillsboro-dr-new-market-al-35761/5620185",
+        "googleMaps": "https://www.google.com/maps/search/?api=1&query=280%20Hillsboro%20Dr%20New%20Market%20AL"
+      }
+    },
+    {
+      "id": "JV-024",
+      "codename": "Kinston Campground",
+      "address": "21017 Hwy 52 West",
+      "city": "Kinston",
+      "county": "Coffee",
+      "price": 245000,
+      "acres": 1.57,
+      "score": 84,
+      "summary": "Broker advertises operating nine-site RV park, five concrete pads, four grass sites, laundry and potential for seven or eight additional sites. Small footprint limits destination potential.",
+      "utilities": "Existing RV sites; hookup specifications unverified",
+      "state": "AL",
+      "name": "Kinston Campground",
+      "listingStatus": "Advertised for sale; reviewed December 4, 2026",
+      "researchStage": "Preliminary screen",
+      "previousPrice": null,
+      "latitude": null,
+      "longitude": null,
+      "zoning": "Verify permitted RV use",
+      "floodZone": "Unknown",
+      "waterfront": "Not established",
+      "verdict": "INVESTIGATE — CONDITIONAL",
+      "moneyToday": "Verify actual income",
+      "buildability": "Verify approvals",
+      "destinationScore": 55,
+      "operationsScore": 85,
+      "expansionScore": 65,
+      "realityCheck": {
+        "confirmed": [
+          "Broker advertises operating nine-site RV park, five concrete pads, four grass sites, laundry and potential for seven or eight additional sites. Small footprint limits destination potential."
+        ],
+        "unknowns": [
+          "Actual revenue and occupancy",
+          "Expansion approvals and septic capacity",
+          "Flood and parcel boundaries"
+        ],
+        "dealKillers": [
+          "Prohibited RV use or inadequate infrastructure"
+        ],
+        "nextActions": [
+          "Contact broker for permits, site plan, financials and current availability"
+        ]
+      },
+      "verification": {
+        "listingReviewed": true,
+        "parcelIdentified": false,
+        "countyGisReviewed": false,
+        "zoningVerified": false,
+        "floodReviewed": false,
+        "utilitiesConfirmed": false,
+        "siteVisited": false
+      },
+      "links": {
+        "listing": "https://www.covingtoncountyhomesandland.com/commercial",
+        "googleMaps": "https://www.google.com/maps/search/?api=1&query=21017%20Hwy%2052%20West%20Kinston%20AL"
+      }
+    },
+    {
+      "id": "JV-025",
+      "codename": "Eight Mile Income Base",
+      "address": "4560 Lott Rd W",
+      "city": "Eight Mile",
+      "county": "Mobile",
+      "price": 325000,
+      "acres": 4.66,
+      "score": 80,
+      "summary": "Six mobile homes with advertised annual gross rent of $53,400 and room for seven additional pads. RV use and seller financial claims require verification.",
+      "utilities": "Existing power and water lines; verify sewer/septic",
+      "state": "AL",
+      "name": "Eight Mile Income Base",
+      "listingStatus": "Advertised for sale; reviewed December 4, 2026",
+      "researchStage": "Preliminary screen",
+      "previousPrice": null,
+      "latitude": null,
+      "longitude": null,
+      "zoning": "Verify permitted RV use",
+      "floodZone": "Unknown",
+      "waterfront": "Not established",
+      "verdict": "INVESTIGATE — CONDITIONAL",
+      "moneyToday": "Verify actual income",
+      "buildability": "Verify approvals",
+      "destinationScore": 55,
+      "operationsScore": 85,
+      "expansionScore": 65,
+      "realityCheck": {
+        "confirmed": [
+          "Six mobile homes with advertised annual gross rent of $53,400 and room for seven additional pads. RV use and seller financial claims require verification."
+        ],
+        "unknowns": [
+          "RV use approval",
+          "Rent roll and expenses",
+          "Expansion and septic capacity"
+        ],
+        "dealKillers": [
+          "Prohibited RV use or inadequate infrastructure"
+        ],
+        "nextActions": [
+          "Contact broker for permits, site plan, financials and current availability"
+        ]
+      },
+      "verification": {
+        "listingReviewed": true,
+        "parcelIdentified": false,
+        "countyGisReviewed": false,
+        "zoningVerified": false,
+        "floodReviewed": false,
+        "utilitiesConfirmed": false,
+        "siteVisited": false
+      },
+      "links": {
+        "listing": "https://llbb.com/properties/listing/4560-lott-rd-w-eight-mile-al--7710248/",
+        "googleMaps": "https://www.google.com/maps/search/?api=1&query=4560%20Lott%20Rd%20W%20Eight%20Mile%20AL"
+      }
     }
   ]
 }
