@@ -1,7 +1,7 @@
 {
   "metadata": {
     "batch": "2026-10-daily-hunt",
-    "updated": "2026-10-08",
+    "updated": "2026-12-04",
     "researchStatus": "Preliminary conditional screen; verify listing and permits independently."
   },
   "properties": [
@@ -16,7 +16,7 @@
       "latitude": 29.65,
       "longitude": -81.97,
       "locationAccuracy": "Approximate; verify parcel GIS",
-      "listingStatus": "Advertised active October 8, 2026",
+      "listingStatus": "Advertised for sale; reviewed December 4, 2026",
       "researchStage": "Preliminary Screen — Conditional Fit",
       "price": 159900,
       "previousPrice": null,
