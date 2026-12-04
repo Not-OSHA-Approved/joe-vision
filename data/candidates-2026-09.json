@@ -1,7 +1,7 @@
 {
   "metadata": {
     "batch": "2026-09-daily-hunt",
-    "updated": "2026-09-30",
+    "updated": "2026-12-04",
     "researchStatus": "Daily-hunt preliminary screen. Listing claims, permits, utilities, sewer cost, owner-financing terms, flood, access, site layout and transferable approvals require independent verification."
   },
   "properties": [
@@ -16,10 +16,10 @@
       "latitude": 31.105,
       "longitude": -87.072,
       "locationAccuracy": "Approximate address marker pending parcel GIS and survey verification",
-      "listingStatus": "Active when screened on September 30, 2026",
+      "listingStatus": "Advertised for sale; reviewed December 4, 2026",
       "researchStage": "Preliminary Screen — Daily Hunt",
-      "price": 375000,
-      "previousPrice": null,
+      "price": 349000,
+      "previousPrice": 375000,
       "acres": 4.2,
       "zoning": "RV-park development reportedly approved/permitted by City of Brewton; exact approvals, conditions and transferability require written verification",
       "waterfront": "No waterfront confirmed",
