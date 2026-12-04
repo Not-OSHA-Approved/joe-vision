@@ -2,7 +2,7 @@
   "metadata": {
     "project": "JOE VISION",
     "version": "0.5.0",
-    "updated": "2026-07-29",
+    "updated": "2026-12-04",
     "countiesInScope": 15
   },
   "properties": [
@@ -17,7 +17,7 @@
       "latitude": 29.05,
       "longitude": -82.52,
       "locationAccuracy": "Approximate pending parcel GIS verification",
-      "listingStatus": "Active",
+      "listingStatus": "Advertised for sale; reviewed December 4, 2026",
       "researchStage": "Verification Stage",
       "price": 459000,
       "previousPrice": 575000,
@@ -78,76 +78,6 @@
       }
     },
     {
-      "id": "JV-002",
-      "codename": "San Pedro Basecamp",
-      "name": "Improved 40-Acre Retreat",
-      "address": "870 SW San Pedro Road",
-      "city": "Madison",
-      "state": "FL",
-      "county": "Madison",
-      "latitude": 30.41,
-      "longitude": -83.47,
-      "locationAccuracy": "Approximate marker pending parcel GIS verification",
-      "listingStatus": "Active",
-      "researchStage": "Preliminary Screen",
-      "price": 249500,
-      "previousPrice": null,
-      "acres": 40.01,
-      "zoning": "Unknown — county verification required",
-      "waterfront": "No waterfront confirmed",
-      "floodZone": "Unknown",
-      "utilities": "Well, septic, electric, and one RV hookup reported",
-      "verdict": "INVESTIGATE",
-      "moneyToday": "NOT YET",
-      "buildability": "MAYBE",
-      "score": 81,
-      "destinationScore": 65,
-      "operationsScore": 83,
-      "expansionScore": 88,
-      "summary": "Large, inexpensive tract with existing well, septic, electric, pole barn, bathhouse, and RV hookup. It lacks a confirmed natural destination draw, but it offers one of the cheapest phased-start platforms currently in the queue.",
-      "realityCheck": {
-        "confirmed": [
-          "The asking price leaves substantially more capital for phased construction.",
-          "The listing reports existing well, septic, electric, bathhouse, pole barn, and an RV hookup.",
-          "Forty acres provides strong expansion and layout flexibility."
-        ],
-        "unknowns": [
-          "Is commercial RV or campground use permitted or realistically approvable?",
-          "How much of the tract is suitable for roads, pads, stormwater, and wastewater?",
-          "Can the existing private utilities contribute to commercial development?",
-          "What experience would make guests choose this location rather than merely pass through?"
-        ],
-        "dealKillers": [
-          "County policy makes commercial campground approval unrealistic.",
-          "Soils, wetlands, or floodplain make commercial wastewater or site development impractical.",
-          "The surrounding demand cannot support a destination-oriented operation."
-        ],
-        "nextActions": [
-          "Verify parcel zoning, future land use, and campground approval path with Madison County.",
-          "Review flood, wetlands, soils, and usable acreage using county and environmental tools.",
-          "Determine the capacity and legal status of the existing well, septic, electric, and RV hookup."
-        ]
-      },
-      "verification": {
-        "listingReviewed": true,
-        "parcelIdentified": true,
-        "countyGisReviewed": false,
-        "zoningVerified": false,
-        "futureLandUseVerified": false,
-        "floodReviewed": false,
-        "wetlandsReviewed": false,
-        "accessVerified": false,
-        "utilitiesConfirmed": false,
-        "planningContacted": false,
-        "developmentOrderObtained": false,
-        "siteVisited": false
-      },
-      "links": {
-        "listing": "https://www.coldwellbanker.com/fl/madison/870-sw-san-pedro-rd/lid-P00800000HBCDX0EuLpIOrJFQDwMYSYahGNGmYFM",
-        "googleMaps": "https://www.google.com/maps/search/?api=1&query=870+SW+San+Pedro+Road+Madison+FL+32340"
-      }
-    },
-    {
       "id": "JV-003",
       "codename": "Cypress Pastures",
       "name": "40-Acre Mini Farm near I-10",
@@ -158,7 +88,7 @@
       "latitude": 30.42,
       "longitude": -83.45,
       "locationAccuracy": "Approximate marker pending parcel GIS verification",
-      "listingStatus": "Active",
+      "listingStatus": "Advertised for sale; reviewed December 4, 2026",
       "researchStage": "Preliminary Screen",
       "price": 350000,
       "previousPrice": null,
@@ -215,76 +145,6 @@
       "links": {
         "listing": "https://www.landwatch.com/madison-county-florida-farms-and-ranches-for-sale/pid/425902886",
         "googleMaps": "https://www.google.com/maps/search/?api=1&query=1914+SW+Jim+Clark+Road+Madison+FL+32340"
-      }
-    },
-    {
-      "id": "JV-004",
-      "codename": "Moseley Hall",
-      "name": "47-Acre Multi-Use Farm",
-      "address": "1701 SW Moseley Hall Road",
-      "city": "Madison",
-      "state": "FL",
-      "county": "Madison",
-      "latitude": 30.36,
-      "longitude": -83.36,
-      "locationAccuracy": "Approximate marker pending parcel GIS verification",
-      "listingStatus": "Active",
-      "researchStage": "Preliminary Screen",
-      "price": 450000,
-      "previousPrice": 460000,
-      "acres": 47.05,
-      "zoning": "Unknown — county verification required",
-      "waterfront": "No waterfront confirmed",
-      "floodZone": "Advertised high and dry; independent verification required",
-      "utilities": "Residence and agricultural irrigation reported",
-      "verdict": "INVESTIGATE",
-      "moneyToday": "NOT YET",
-      "buildability": "MAYBE",
-      "score": 79,
-      "destinationScore": 63,
-      "operationsScore": 79,
-      "expansionScore": 93,
-      "summary": "The largest tract in the current queue, advertised as high and dry with irrigated acreage and existing improvements. Strong expansion flexibility, but it needs a compelling destination story and a verified entitlement path before it outranks waterfront or recreation-driven sites.",
-      "realityCheck": {
-        "confirmed": [
-          "This is the largest current candidate at approximately 47 acres.",
-          "The listing reports existing residential and agricultural improvements plus irrigated acreage.",
-          "The asking price remains within budget and has been reduced."
-        ],
-        "unknowns": [
-          "Is the advertised high-and-dry condition supported by official mapping and field conditions?",
-          "Can existing agricultural infrastructure reduce first-phase development costs?",
-          "Will Madison County support commercial campground or RV-destination use?",
-          "What compelling guest experience can the property provide without expensive manufactured amenities?"
-        ],
-        "dealKillers": [
-          "The entitlement path is politically or technically unrealistic.",
-          "The site lacks enough natural or regional draw to sustain the intended business.",
-          "Commercial utilities and wastewater require disproportionate investment."
-        ],
-        "nextActions": [
-          "Verify zoning, future land use, and campground approval path with Madison County.",
-          "Independently check floodplain, wetlands, soils, and the high-and-dry claim.",
-          "Inventory existing infrastructure and identify the strongest feasible destination concept."
-        ]
-      },
-      "verification": {
-        "listingReviewed": true,
-        "parcelIdentified": true,
-        "countyGisReviewed": false,
-        "zoningVerified": false,
-        "futureLandUseVerified": false,
-        "floodReviewed": false,
-        "wetlandsReviewed": false,
-        "accessVerified": false,
-        "utilitiesConfirmed": false,
-        "planningContacted": false,
-        "developmentOrderObtained": false,
-        "siteVisited": false
-      },
-      "links": {
-        "listing": "https://www.landwatch.com/madison-county-florida-farms-and-ranches-for-sale/pid/425877791",
-        "googleMaps": "https://www.google.com/maps/search/?api=1&query=1701+SW+Moseley+Hall+Road+Madison+FL+32340"
       }
     }
   ]
