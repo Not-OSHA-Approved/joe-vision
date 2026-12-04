@@ -184,6 +184,7 @@ function selectProperty(propertyId) {
 function addMarkers() {
   const bounds = [];
   properties.forEach(property => {
+    if (!Number.isFinite(property.latitude) || !Number.isFinite(property.longitude)) return;
     const icon = L.divIcon({ className: "custom-pin", html: `<div class="pin"><span>${property.score}</span></div>`, iconSize: [48, 48], iconAnchor: [24, 46] });
     const marker = L.marker([property.latitude, property.longitude], { icon }).addTo(window.joeVisionMap);
     marker.bindPopup(`<strong>${property.codename}</strong><br>${property.name}<br>${formatCurrency(property.price)} · ${property.acres} acres<br><em>${property.locationAccuracy}</em>`);
@@ -211,6 +212,8 @@ async function initializeDashboard() {
     counties = countyData.counties || {};
     if (!properties.length) throw new Error("No properties found in the database.");
     renderMetrics(propertyData);
+    const updated = candidateData.metadata?.updated || propertyData.metadata?.updated;
+    if (updated) document.querySelector("footer span").textContent = `Gulf Coast Development Intelligence · Updated ${updated}`;
     addMarkers();
     selectProperty(properties.slice().sort((a, b) => b.score - a.score)[0].id);
   } catch (error) {
