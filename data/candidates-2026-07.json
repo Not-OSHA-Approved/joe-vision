@@ -1,7 +1,7 @@
 {
   "metadata": {
     "batch": "2026-07-curated-1",
-    "updated": "2026-07-29",
+    "updated": "2026-12-04",
     "researchStatus": "Preliminary listing screen; all zoning, parcel, access, flood, wetlands, and utility facts require independent verification."
   },
   "properties": [
@@ -14,9 +14,9 @@
       "state": "FL",
       "county": "Levy",
       "latitude": 29.18,
-      "longitude": -83.00,
+      "longitude": -83,
       "locationAccuracy": "Approximate Cedar Key corridor marker pending parcel GIS verification",
-      "listingStatus": "Active when screened",
+      "listingStatus": "Advertised for sale; reviewed December 4, 2026",
       "researchStage": "Preliminary Screen",
       "price": 385000,
       "previousPrice": null,
@@ -57,124 +57,23 @@
           "Confirm driveway and commercial-access feasibility with the appropriate road authority."
         ]
       },
-      "verification": {"listingReviewed":true,"parcelIdentified":false,"countyGisReviewed":false,"zoningVerified":false,"futureLandUseVerified":false,"floodReviewed":false,"wetlandsReviewed":false,"accessVerified":false,"utilitiesConfirmed":false,"planningContacted":false,"developmentOrderObtained":false,"siteVisited":false},
+      "verification": {
+        "listingReviewed": true,
+        "parcelIdentified": false,
+        "countyGisReviewed": false,
+        "zoningVerified": false,
+        "futureLandUseVerified": false,
+        "floodReviewed": false,
+        "wetlandsReviewed": false,
+        "accessVerified": false,
+        "utilitiesConfirmed": false,
+        "planningContacted": false,
+        "developmentOrderObtained": false,
+        "siteVisited": false
+      },
       "links": {
         "listing": "https://www.realtor.com/realestateandhomes-detail/State-Rd-24_Cedar-Key_FL_32625_M96677-49641",
         "googleMaps": "https://www.google.com/maps/search/?api=1&query=State+Road+24+Cedar+Key+FL+32625"
-      }
-    },
-    {
-      "id": "JV-006",
-      "codename": "Chiefland Gateway",
-      "name": "20-Acre Highway Frontage Farm",
-      "address": "SR 345",
-      "city": "Chiefland",
-      "state": "FL",
-      "county": "Levy",
-      "latitude": 29.48,
-      "longitude": -82.86,
-      "locationAccuracy": "Approximate SR 345 corridor marker pending parcel GIS verification",
-      "listingStatus": "Active when screened",
-      "researchStage": "Preliminary Screen",
-      "price": 440000,
-      "previousPrice": null,
-      "acres": 20.0,
-      "zoning": "Residential, formerly agricultural — listing claim requires county verification",
-      "waterfront": "No waterfront confirmed; Cedar Key approximately 20 minutes away per listing",
-      "floodZone": "Unknown",
-      "utilities": "Two wells, electric, irrigation, cable and internet availability reported",
-      "verdict": "INVESTIGATE",
-      "moneyToday": "NOT YET",
-      "buildability": "MAYBE",
-      "score": 86,
-      "destinationScore": 80,
-      "operationsScore": 88,
-      "expansionScore": 83,
-      "summary": "A highly improved 20-acre tract with extensive paved-highway frontage, multiple permitted driveways, wells, electric, irrigation, fencing, and a large pole barn. It is one of the strongest operational head starts in the queue, but residential zoning and commercial-use approval are the entire ballgame.",
-      "realityCheck": {
-        "confirmed": [
-          "The listing reports approximately 1,306 feet of paved SR 345 frontage plus county-road frontage.",
-          "Existing improvements reportedly include two wells, electric service, irrigation, fencing, permitted driveways, and a 40-by-60-foot pole barn.",
-          "Chiefland supplies and Cedar Key recreation are both reasonably close."
-        ],
-        "unknowns": [
-          "Can a commercial RV destination be approved under the current zoning and future land-use designation?",
-          "Can the parcel support commercial wastewater and stormwater requirements?",
-          "Will highway access accommodate large RV traffic without costly improvements?",
-          "Is 20 acres sufficient after buffers, drainage, roads, and support facilities?"
-        ],
-        "dealKillers": [
-          "Residential entitlement cannot be changed or conditioned for the intended use.",
-          "Commercial entrance work or turn-lane requirements consume the budget.",
-          "Usable site count is too low to support the purchase and infrastructure cost."
-        ],
-        "nextActions": [
-          "Verify zoning, future land use, parcel boundaries, and campground approval path with Levy County.",
-          "Confirm permitted-driveway records and commercial-access requirements for SR 345.",
-          "Evaluate whether the existing wells, electric, barn, and irrigation meaningfully reduce Phase 1 costs."
-        ]
-      },
-      "verification": {"listingReviewed":true,"parcelIdentified":false,"countyGisReviewed":false,"zoningVerified":false,"futureLandUseVerified":false,"floodReviewed":false,"wetlandsReviewed":false,"accessVerified":false,"utilitiesConfirmed":false,"planningContacted":false,"developmentOrderObtained":false,"siteVisited":false},
-      "links": {
-        "listing": "https://www.realtor.com/realestateandhomes-detail/0-SR-345_Chiefland_FL_32626_M91804-97003",
-        "googleMaps": "https://www.google.com/maps/search/?api=1&query=SR+345+Chiefland+FL+32626"
-      }
-    },
-    {
-      "id": "JV-007",
-      "codename": "Williston Head Start",
-      "name": "High-and-Dry Improved 20 Acres",
-      "address": "200 SE 183rd Terrace",
-      "city": "Williston",
-      "state": "FL",
-      "county": "Levy",
-      "latitude": 29.38,
-      "longitude": -82.45,
-      "locationAccuracy": "Approximate address marker pending parcel GIS verification",
-      "listingStatus": "Active when screened",
-      "researchStage": "Preliminary Screen",
-      "price": 0,
-      "previousPrice": null,
-      "acres": 20.0,
-      "zoning": "AG reported — county verification required",
-      "waterfront": "No waterfront confirmed",
-      "floodZone": "Advertised high and dry; independent verification required",
-      "utilities": "Well and power reported",
-      "verdict": "INVESTIGATE",
-      "moneyToday": "NOT YET — PRICE NEEDS CONFIRMATION",
-      "buildability": "MAYBE",
-      "score": 79,
-      "destinationScore": 63,
-      "operationsScore": 90,
-      "expansionScore": 82,
-      "summary": "Twenty fenced acres on a paved road with well, power, open pasture, and two pole barns reported. The infrastructure and proximity to Williston, Ocala, Gainesville, and major equestrian destinations create business options, but the current asking price must be confirmed and the site needs a stronger guest-experience concept.",
-      "realityCheck": {
-        "confirmed": [
-          "The listing reports 20 acres, paved-road access, perimeter fencing, well, power, and two pole barns.",
-          "Williston is close, with Ocala and Gainesville regional services within practical reach.",
-          "No HOA and no deed restrictions are reported."
-        ],
-        "unknowns": [
-          "What is the current asking price?",
-          "Does AG zoning permit campground use, require a special exception, or prohibit it?",
-          "Is the high-and-dry claim supported by official flood and soils data?",
-          "What destination concept would create demand beyond equestrian or overnight use?"
-        ],
-        "dealKillers": [
-          "The confirmed price exceeds the project's value threshold.",
-          "Commercial transient use cannot be approved.",
-          "The location lacks sufficient demand for the proposed business model."
-        ],
-        "nextActions": [
-          "Confirm current listing price and status.",
-          "Verify parcel zoning, future land use, floodplain, soils, and campground approval path.",
-          "Assess equestrian-event, Ocala, Gainesville, and regional-travel demand as possible revenue drivers."
-        ]
-      },
-      "verification": {"listingReviewed":true,"parcelIdentified":true,"countyGisReviewed":false,"zoningVerified":false,"futureLandUseVerified":false,"floodReviewed":false,"wetlandsReviewed":false,"accessVerified":false,"utilitiesConfirmed":false,"planningContacted":false,"developmentOrderObtained":false,"siteVisited":false},
-      "links": {
-        "listing": "https://www.realtor.com/realestateandhomes-detail/200-SE-183rd-Ter_Williston_FL_32696_M99872-37853",
-        "googleMaps": "https://www.google.com/maps/search/?api=1&query=200+SE+183rd+Terrace+Williston+FL+32696"
       }
     },
     {
@@ -188,11 +87,11 @@
       "latitude": 30.25,
       "longitude": -83.24,
       "locationAccuracy": "Approximate Dowling Park marker pending parcel GIS verification",
-      "listingStatus": "Available when screened",
+      "listingStatus": "Advertised for sale; reviewed December 4, 2026",
       "researchStage": "Preliminary Screen",
       "price": 195000,
       "previousPrice": 180000,
-      "acres": 20.0,
+      "acres": 20,
       "zoning": "Unknown — county verification required",
       "waterfront": "No waterfront confirmed; Suwannee River region",
       "floodZone": "Unknown",
@@ -228,67 +127,23 @@
           "Map river access, springs, parks, and regional traffic to determine whether a destination concept exists."
         ]
       },
-      "verification": {"listingReviewed":true,"parcelIdentified":false,"countyGisReviewed":false,"zoningVerified":false,"futureLandUseVerified":false,"floodReviewed":false,"wetlandsReviewed":false,"accessVerified":false,"utilitiesConfirmed":false,"planningContacted":false,"developmentOrderObtained":false,"siteVisited":false},
+      "verification": {
+        "listingReviewed": true,
+        "parcelIdentified": false,
+        "countyGisReviewed": false,
+        "zoningVerified": false,
+        "futureLandUseVerified": false,
+        "floodReviewed": false,
+        "wetlandsReviewed": false,
+        "accessVerified": false,
+        "utilitiesConfirmed": false,
+        "planningContacted": false,
+        "developmentOrderObtained": false,
+        "siteVisited": false
+      },
       "links": {
         "listing": "https://www.landwatch.com/suwannee-county-florida-undeveloped-land-for-sale/pid/425117861",
         "googleMaps": "https://www.google.com/maps/search/?api=1&query=221st+Road+Dowling+Park+FL+32060"
-      }
-    },
-    {
-      "id": "JV-009",
-      "codename": "Farr Outpost",
-      "name": "Improved 20-Acre Off-Grid Camp",
-      "address": "Farr Road",
-      "city": "Perry",
-      "state": "FL",
-      "county": "Taylor",
-      "latitude": 30.12,
-      "longitude": -83.58,
-      "locationAccuracy": "Approximate Perry-area marker pending parcel GIS verification",
-      "listingStatus": "Active when screened",
-      "researchStage": "Preliminary Screen",
-      "price": 298000,
-      "previousPrice": null,
-      "acres": 20.0,
-      "zoning": "Unknown — Taylor County verification required",
-      "waterfront": "No waterfront confirmed",
-      "floodZone": "Listing reports only 5 to 6 acres remain dry year-round; major constraint review required",
-      "utilities": "Well, septic, solar, generator, propane, water treatment, 240-volt wiring, and Starlink reported",
-      "verdict": "INVESTIGATE",
-      "moneyToday": "NOT YET",
-      "buildability": "MAYBE — LIMITED DRY ACREAGE REPORTED",
-      "score": 80,
-      "destinationScore": 76,
-      "operationsScore": 92,
-      "expansionScore": 38,
-      "summary": "A remarkably complete off-grid camp with extensive utility infrastructure, structures, trails, fencing, and communications already in place. Taylor County's historically flexible rural environment makes it worth studying, but the reported 5 to 6 dry acres may sharply limit a commercial layout.",
-      "realityCheck": {
-        "confirmed": [
-          "The listing reports well, septic, solar, generator, propane, water treatment, Starlink, 240-volt wiring, structures, fencing, and trails.",
-          "The asking price is within budget and the property could support immediate private or staff use.",
-          "Taylor County deserves priority research based on Chris and Becky's prior experience with comparatively flexible rural RV rules."
-        ],
-        "unknowns": [
-          "What zoning and future land use apply, and what commercial campground process would be required?",
-          "Exactly how much acreage is dry, developable, and suitable for wastewater and roads?",
-          "Can the existing private systems legally or economically serve commercial development?",
-          "Is the location close enough to recreation and travel demand to support guests?"
-        ],
-        "dealKillers": [
-          "Only 5 to 6 dry acres are usable and cannot support a profitable site count.",
-          "Wetlands, floodplain, soils, or wastewater constraints prevent expansion.",
-          "Commercial transient use or access is not approvable despite flexible private-RV rules."
-        ],
-        "nextActions": [
-          "Verify the parcel's zoning, future land use, floodplain, wetlands, soils, and actual dry acreage.",
-          "Ask Taylor County separately about private RV occupancy and commercial campground approval.",
-          "Inventory every existing system and determine which assets are permitted, transferable, and commercially useful."
-        ]
-      },
-      "verification": {"listingReviewed":true,"parcelIdentified":false,"countyGisReviewed":false,"zoningVerified":false,"futureLandUseVerified":false,"floodReviewed":false,"wetlandsReviewed":false,"accessVerified":false,"utilitiesConfirmed":false,"planningContacted":false,"developmentOrderObtained":false,"siteVisited":false},
-      "links": {
-        "listing": "https://www.landwatch.com/taylor-county-florida-recreational-property-for-sale/pid/421204217",
-        "googleMaps": "https://www.google.com/maps/search/?api=1&query=Farr+Road+Perry+FL+32347"
       }
     },
     {
@@ -302,7 +157,7 @@
       "latitude": 28.91,
       "longitude": -82.65,
       "locationAccuracy": "Approximate address marker pending parcel and unit-count verification",
-      "listingStatus": "Active when screened",
+      "listingStatus": "Advertised for sale; reviewed December 4, 2026",
       "researchStage": "Preliminary Screen — Wildcard",
       "price": 449000,
       "previousPrice": null,
@@ -343,7 +198,20 @@
           "Inspect every unit and system, then compare purchase-plus-rehab cost against starting from bare land."
         ]
       },
-      "verification": {"listingReviewed":true,"parcelIdentified":true,"countyGisReviewed":false,"zoningVerified":false,"futureLandUseVerified":false,"floodReviewed":false,"wetlandsReviewed":false,"accessVerified":false,"utilitiesConfirmed":false,"planningContacted":false,"developmentOrderObtained":false,"siteVisited":false},
+      "verification": {
+        "listingReviewed": true,
+        "parcelIdentified": true,
+        "countyGisReviewed": false,
+        "zoningVerified": false,
+        "futureLandUseVerified": false,
+        "floodReviewed": false,
+        "wetlandsReviewed": false,
+        "accessVerified": false,
+        "utilitiesConfirmed": false,
+        "planningContacted": false,
+        "developmentOrderObtained": false,
+        "siteVisited": false
+      },
       "links": {
         "listing": "https://www.land.com/property/8015-w-baja-court-crystal-river-florida-34428/22548154/",
         "googleMaps": "https://www.google.com/maps/search/?api=1&query=8015+W+Baja+Court+Crystal+River+FL+34428"
