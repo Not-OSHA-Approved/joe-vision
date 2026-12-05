@@ -1,6 +1,17 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "listings": [
+    {
+      "title": "Owl Bluff, Lot 20, Murphy, NC",
+      "region": "Murphy, NC",
+      "price": 6000,
+      "acres": 1.02,
+      "utilities": "unknown",
+      "utility_details": "Undeveloped; service availability unverified.",
+      "rv_rules": "Not verified; check Owl Creek Ridge covenants and county requirements.",
+      "notes": "Active listing MLS 100581703. Wooded mountain parcel; verify grade, legal access and RV maneuvering. HOA status unknown.",
+      "url": "https://www.landsearch.com/properties/owl-blf-murphy-nc-28906/5339554"
+    },
     {
       "title": "Rattlesnake Lane, Mount Jackson, VA",
       "region": "Edinburg, VA",
@@ -11,6 +22,17 @@
       "rv_rules": "Full-time RV occupancy not verified; check zoning and deed restrictions.",
       "notes": "4WD access required; confirm legal access and whether an RV can reach the lot. HOA and environmental constraints not independently verified.",
       "url": "https://www.realtor.com/realestateandhomes-detail/Mount-Jackson_VA_22842_M90043-90669"
+    },
+    {
+      "title": "Marrestop Road, Murphy, NC",
+      "region": "Murphy, NC",
+      "price": 12000,
+      "acres": 0.87,
+      "utilities": "raw",
+      "utility_details": "Power at road; no installed well or septic reported.",
+      "rv_rules": "Seller reports no county zoning outside city limits and no HOA or covenants found; RV occupancy still unverified.",
+      "notes": "Active seller listing. Paved frontage but raised bank blocks vehicle entry; excavation required. Sloped lot, neighbors on both sides and power easement. Confirm access and environmental constraints.",
+      "url": "https://scoutlandgroup.com/property/0-87-acres-in-cherokee-county-nc-wooded-lot-power-at-the-road/"
     },
     {
       "title": "Toll House Road, Maurertown, VA",
