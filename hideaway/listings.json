@@ -1,1 +1,82 @@
-{"updated":null,"listings":[]}
+{
+  "updated": "2026-12-04",
+  "listings": [
+    {
+      "title": "Rattlesnake Lane, Mount Jackson, VA",
+      "region": "Edinburg, VA",
+      "price": 9000,
+      "acres": 0.86,
+      "utilities": "unknown",
+      "utility_details": "Electricity available per listing; installed service, well and septic unknown.",
+      "rv_rules": "Full-time RV occupancy not verified; check zoning and deed restrictions.",
+      "notes": "4WD access required; confirm legal access and whether an RV can reach the lot. HOA and environmental constraints not independently verified.",
+      "url": "https://www.realtor.com/realestateandhomes-detail/Mount-Jackson_VA_22842_M90043-90669"
+    },
+    {
+      "title": "Toll House Road, Maurertown, VA",
+      "region": "Edinburg, VA",
+      "price": 15000,
+      "acres": 0.6,
+      "utilities": "unknown",
+      "utility_details": "Public utilities advertised as available; connections not confirmed.",
+      "rv_rules": "Full-time RV occupancy not verified; check zoning and deed restrictions.",
+      "notes": "R-2 zoning; potential building lot. Verify permitted uses. HOA and environmental constraints not independently verified.",
+      "url": "https://www.realtor.com/realestateandhomes-detail/Toll-House-Rd_Maurertown_VA_22644_M96795-38399"
+    },
+    {
+      "title": "Dogwood Drive, New Market, VA",
+      "region": "Edinburg, VA",
+      "price": 23000,
+      "acres": 0.74,
+      "utilities": "unknown",
+      "utility_details": "Not verified.",
+      "rv_rules": "Full-time RV occupancy not verified; check zoning and deed restrictions.",
+      "notes": "Borders national forest; marketed for recreation, not confirmed for permanent residence. HOA and environmental constraints not independently verified.",
+      "url": "https://www.realtor.com/realestateandhomes-detail/Dogwood-Dr_New-Market_VA_22844_M98875-41426"
+    },
+    {
+      "title": "Walnut Street, Morrisville, PA",
+      "region": "Bucks County, PA",
+      "price": 25000,
+      "acres": 0.68,
+      "utilities": "unknown",
+      "utility_details": "Not verified.",
+      "rv_rules": "Full-time RV occupancy not verified; check zoning and deed restrictions.",
+      "notes": "Undeveloped; seller makes no assurances about future use. Verify access, flood risk and buildability. HOA and environmental constraints not independently verified.",
+      "url": "https://www.landsearch.com/properties/walnut-st-morrisville-pa-19067/4866396"
+    },
+    {
+      "title": "61 E Green Lane, Bristol, PA",
+      "region": "Bucks County, PA",
+      "price": 25000,
+      "acres": 0.53,
+      "utilities": "unknown",
+      "utility_details": "Not verified.",
+      "rv_rules": "Full-time RV occupancy not verified; check zoning and deed restrictions.",
+      "notes": "Undeveloped; seller makes no assurances about future use. Verify access, flood risk and buildability. HOA and environmental constraints not independently verified.",
+      "url": "https://www.landsearch.com/properties/61-e-green-ln-bristol-pa-19007/4866179"
+    },
+    {
+      "title": "305 Shawnee Avenue, Easton, PA",
+      "region": "Easton, PA",
+      "price": 50000,
+      "acres": 0.55,
+      "utilities": "unknown",
+      "utility_details": "Not verified.",
+      "rv_rules": "Full-time RV occupancy not verified; check zoning and deed restrictions.",
+      "notes": "Wooded residential lot on College Hill; check slope and RV access. HOA and environmental constraints not independently verified.",
+      "url": "https://www.landsearch.com/properties/305-shawnee-ave-easton-pa-18042/4626065"
+    },
+    {
+      "title": "Wolf Gap Road, Edinburg, VA",
+      "region": "Edinburg, VA",
+      "price": 58000,
+      "acres": 1.06,
+      "utilities": "unknown",
+      "utility_details": "Not verified.",
+      "rv_rules": "Full-time RV occupancy not verified; check zoning and deed restrictions.",
+      "notes": "Wooded parcel with rustic fixer-upper cabin; included as an improved-property lead above $50k. HOA and environmental constraints not independently verified.",
+      "url": "https://www.redfin.com/VA/Edinburg/Unknown-22824/home/102252000"
+    }
+  ]
+}
