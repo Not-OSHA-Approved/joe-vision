@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05",
+  "updated": "2026-12-07",
   "listings": [
     {
       "title": "Owl Bluff, Lot 20, Murphy, NC",
@@ -24,6 +24,17 @@
       "url": "https://www.realtor.com/realestateandhomes-detail/Mount-Jackson_VA_22842_M90043-90669"
     },
     {
+      "title": "Forest Ridge Trail, Lot 170, Fort Valley, VA",
+      "region": "Edinburg, VA",
+      "price": 10000,
+      "acres": 0.91,
+      "utilities": "unknown",
+      "utility_details": "Unknown",
+      "rv_rules": "RV occupancy and stay limits not verified.",
+      "notes": "Wooded hillside in Mine Mountain community; verify covenants, HOA, slope and RV access. Flood and wetlands not verified.",
+      "url": "https://www.funkhousergroup.com/property/lot-170-forest-ridge-trail-fort-valley-va-22652/105482237/"
+    },
+    {
       "title": "Marrestop Road, Murphy, NC",
       "region": "Murphy, NC",
       "price": 12000,
@@ -44,6 +55,28 @@
       "rv_rules": "Full-time RV occupancy not verified; check zoning and deed restrictions.",
       "notes": "R-2 zoning; potential building lot. Verify permitted uses. HOA and environmental constraints not independently verified.",
       "url": "https://www.realtor.com/realestateandhomes-detail/Toll-House-Rd_Maurertown_VA_22644_M96795-38399"
+    },
+    {
+      "title": "Alum Springs Road, Basye, VA",
+      "region": "Edinburg, VA",
+      "price": 17500,
+      "acres": 1,
+      "utilities": "unknown",
+      "utility_details": "Unknown",
+      "rv_rules": "RV occupancy and stay limits not verified.",
+      "notes": "Advertised for recreation; gate mentioned. Confirm legal access and restrictions. Recent Trulia price reduced from $25,000. Flood and wetlands not verified.",
+      "url": "https://www.trulia.com/home/alum-springs-rd-basye-va-22810-223677596"
+    },
+    {
+      "title": "Holly Ridge Road, Mount Jackson, VA",
+      "region": "Edinburg, VA",
+      "price": 20000,
+      "acres": 1.35,
+      "utilities": "unknown",
+      "utility_details": "Alternative three-bedroom septic approval advertised; installation not confirmed.",
+      "rv_rules": "RV occupancy and stay limits not verified.",
+      "notes": "WARNING: HOA dues $450 annually; residential subdivision. Low priority; check covenants before considering. Flood and wetlands not verified.",
+      "url": "https://petehill.funkhousergroup.com/property/holly-ridge-road-mount-jackson-va-22842/7798194/"
     },
     {
       "title": "Dogwood Drive, New Market, VA",
