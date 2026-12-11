@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-11",
   "listings": [
     {
       "title": "Owl Bluff, Lot 20, Murphy, NC",
@@ -88,6 +88,17 @@
       "rv_rules": "Full-time RV occupancy not verified; check zoning and deed restrictions.",
       "notes": "Borders national forest; marketed for recreation, not confirmed for permanent residence. HOA and environmental constraints not independently verified.",
       "url": "https://www.realtor.com/realestateandhomes-detail/Dogwood-Dr_New-Market_VA_22844_M98875-41426"
+    },
+    {
+      "title": "View Ridge Trail, Lot 14, Murphy, NC",
+      "region": "Murphy, NC",
+      "price": 24500,
+      "acres": 1,
+      "utilities": "partial",
+      "utility_details": "Installed two-bedroom septic reported; electric installation claimed in description but structured listing field conflicts. Deeded water rights; connection unverified.",
+      "rv_rules": "Listing advertises small campers allowed; exact size, duration, frequency, permits and recorded covenants unverified. Residential minimum house size 1200 sq ft.",
+      "notes": "Active MLS 100593436; paved road, level/sloped terrain, HOA $300/year. Low priority due to HOA. Third-party flood score 1/10; FEMA and wetlands not verified. Confirm RV maneuvering and legal access. Checked 2026-12-11.",
+      "url": "https://www.redfin.com/NC/Murphy/Lot-14-View-Ridge-Trl-28906/home/202085445"
     },
     {
       "title": "Walnut Street, Morrisville, PA",
