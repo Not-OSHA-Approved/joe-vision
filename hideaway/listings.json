@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "listings": [
     {
       "title": "Owl Bluff, Lot 20, Murphy, NC",
@@ -44,6 +44,17 @@
       "rv_rules": "Seller reports no county zoning outside city limits and no HOA or covenants found; RV occupancy still unverified.",
       "notes": "Active seller listing. Paved frontage but raised bank blocks vehicle entry; excavation required. Sloped lot, neighbors on both sides and power easement. Confirm access and environmental constraints.",
       "url": "https://scoutlandgroup.com/property/0-87-acres-in-cherokee-county-nc-wooded-lot-power-at-the-road/"
+    },
+    {
+      "title": "Forest Drive, Luray, VA",
+      "region": "Edinburg, VA",
+      "price": 12900,
+      "acres": 0.53,
+      "utilities": "unknown",
+      "utility_details": "Connections and availability not verified.",
+      "rv_rules": "Short-term rental friendly subdivision advertised; this does not establish RV permission. Duration, frequency, permits and covenants unknown.",
+      "notes": "Active advertised MLS VAPA2006808; broker feed refreshed Dec 11, 2026. Owner financing: 10% down ($1,290), 6% interest, 2–3 year term. HOA $125/year; low priority. Page County parcel 39B3-2-49, residential zoning. Legal RV access, terrain, flood and wetlands unverified.",
+      "url": "https://www.meroteamhomes.com/landlots-for-sale/Forest-Drive-Luray-VA-22835-436542238"
     },
     {
       "title": "Toll House Road, Maurertown, VA",
