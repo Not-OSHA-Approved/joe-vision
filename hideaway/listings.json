@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "listings": [
     {
       "title": "Owl Bluff, Lot 20, Murphy, NC",
@@ -55,6 +55,28 @@
       "rv_rules": "Seller reports no county zoning outside city limits and no HOA or covenants found; RV occupancy still unverified.",
       "notes": "Active seller listing. Paved frontage but raised bank blocks vehicle entry; excavation required. Sloped lot, neighbors on both sides and power easement. Confirm access and environmental constraints.",
       "url": "https://scoutlandgroup.com/property/0-87-acres-in-cherokee-county-nc-wooded-lot-power-at-the-road/"
+    },
+    {
+      "title": "Darwin Drive, Luray, VA",
+      "region": "Edinburg, VA",
+      "price": 12500,
+      "acres": 0.8,
+      "utilities": "unknown",
+      "utility_details": "Undeveloped; connections and availability unverified.",
+      "rv_rules": "RV duration, frequency, permits and deed restrictions unverified.",
+      "notes": "Advertised for sale, MLS VAPA2006784. Realtor.com recent area results $12,500; LandSearch older feed $13,000; confirm asking price. Wooded, paved frontage; older listing reports no HOA, not independently confirmed. Legal RV access, pad, flood and wetlands unknown. Checked Dec 14, 2026.",
+      "url": "https://www.landsearch.com/properties/darwin-dr-luray-va-22835/5699043"
+    },
+    {
+      "title": "Indian Trail Road, Luray, VA",
+      "region": "Edinburg, VA",
+      "price": 12800,
+      "acres": 0.74,
+      "utilities": "unknown",
+      "utility_details": "Connections and availability unverified.",
+      "rv_rules": "RV duration, frequency, permits and recorded covenants unverified.",
+      "notes": "Advertised for sale MLS VAPA2006860; recent Realtor.com area results $12,800, older feeds higher. Wooded Shenandoah Forest subdivision; HOA reported $9/month. Low priority; access, pad, flood and wetlands unknown. Checked Dec 14, 2026.",
+      "url": "https://www.redfin.com/VA/Luray/Indian-Trail-Rd-22835/home/75062711"
     },
     {
       "title": "Forest Drive, Luray, VA",
@@ -143,6 +165,17 @@
       "rv_rules": "Full-time RV occupancy not verified; check zoning and deed restrictions.",
       "notes": "Undeveloped; seller makes no assurances about future use. Verify access, flood risk and buildability. HOA and environmental constraints not independently verified.",
       "url": "https://www.landsearch.com/properties/61-e-green-ln-bristol-pa-19007/4866179"
+    },
+    {
+      "title": "D47 Greenway Lane, Luray, VA",
+      "region": "Edinburg, VA",
+      "price": 25000,
+      "acres": 0.65,
+      "utilities": "unknown",
+      "utility_details": "Connections and availability unverified.",
+      "rv_rules": "Marketed for weekend camping; legal RV duration, frequency, permits and covenants unverified.",
+      "notes": "Advertised active MLS 669252; recent Realtor.com area results corroborate price. Cleared wooded lot with gravel driveway, recreational use advertised, residential zoning, HOA $100/year. RV dimensions, legal access, flood and wetlands unknown. Checked Dec 14, 2026.",
+      "url": "https://www.howardhanna.com/property/d47-greenway-lane-luray-va-22835-387_669252"
     }
   ]
 }
