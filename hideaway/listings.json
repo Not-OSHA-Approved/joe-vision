@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "listings": [
     {
       "title": "Owl Bluff, Lot 20, Murphy, NC",
@@ -44,6 +44,17 @@
       "rv_rules": "RV occupancy and stay limits not verified.",
       "notes": "Wooded hillside in Mine Mountain community; verify covenants, HOA, slope and RV access. Flood and wetlands not verified.",
       "url": "https://www.funkhousergroup.com/property/lot-170-forest-ridge-trail-fort-valley-va-22652/105482237/"
+    },
+    {
+      "title": "Joe Brown Highway, Lot 27, Murphy, NC",
+      "region": "Murphy, NC",
+      "price": 10000,
+      "acres": 0.8,
+      "utilities": "raw",
+      "utility_details": "No installed utilities, water or sewer reported; nearby availability unknown.",
+      "rv_rules": "Advertised unrestricted and outside city limits; zoning listed as none. Legal RV duration, frequency, permits and recorded deed restrictions unverified.",
+      "notes": "Advertised active MLS 98524905 / 153726; checked Dec 15, 2026. No HOA reported by broker. Wooded, sloped; verify legal driveway access, RV pad and maneuvering, flood and wetlands. Parcel 459318408192000.",
+      "url": "https://www.landsearch.com/properties/joe-brown-hwy-murphy-nc-28906/5303231"
     },
     {
       "title": "Marrestop Road, Murphy, NC",
@@ -108,8 +119,8 @@
       "utilities": "unknown",
       "utility_details": "Unknown",
       "rv_rules": "RV occupancy and stay limits not verified.",
-      "notes": "Advertised for recreation; gate mentioned. Confirm legal access and restrictions. Recent Trulia price reduced from $25,000. Flood and wetlands not verified.",
-      "url": "https://www.trulia.com/home/alum-springs-rd-basye-va-22810-223677596"
+      "notes": "Advertised for recreation; gate mentioned. Confirm legal access and restrictions. Recent Trulia price reduced from $25,000. Flood and wetlands not verified. Broker MLS 681657 confirms active at $17,500 on Dec 15, 2026.",
+      "url": "https://adam.williams.funkhousergroup.com/property/alum-springs-road-basye-va-22810/109111295/"
     },
     {
       "title": "Holly Ridge Road, Mount Jackson, VA",
