@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "listings": [
     {
       "title": "Owl Bluff, Lot 20, Murphy, NC",
@@ -66,6 +66,17 @@
       "rv_rules": "Advertised unrestricted; jurisdiction, legal RV duration, frequency, permits and recorded deed restrictions unverified.",
       "notes": "Advertised active MLS 98525024, checked Dec 17, 2026. Access advertised from Norwell Street or Joe Brown Highway; legal easement, driveway grade, usable RV pad, HOA, flood and wetlands unverified. Distinct MLS from Lot 27; confirm parcel identity.",
       "url": "https://www.houzeo.com/homes/lot-i-6-joe-brown-hwy-murphy-nc-28906/hzid_d7002617"
+    },
+    {
+      "title": "Joe Brown Highway, Lot 26, Murphy, NC",
+      "region": "Murphy, NC",
+      "price": 10000,
+      "acres": 0.91,
+      "utilities": "raw",
+      "utility_details": "No public water or sewer; no installed utilities indicated. Nearby availability unknown.",
+      "rv_rules": "Advertised unrestricted; broker lists no zoning. Legal RV duration, frequency, permits and recorded covenants unverified.",
+      "notes": "Advertised active MLS 98543846 / 153725, checked Dec 18, 2026. Parcel 459206499927000. Wooded and sloped; legal access, RV pad, HOA and wetlands unknown. Third-party flood score 1/10; FEMA status unverified.",
+      "url": "https://www.redfin.com/NC/Murphy/Lot-26-Joe-Brown-Hwy-28906/home/197809295"
     },
     {
       "title": "Marrestop Road, Murphy, NC",
@@ -183,9 +194,9 @@
       "price": 25000,
       "acres": 0.53,
       "utilities": "unknown",
-      "utility_details": "Not verified.",
+      "utility_details": "No water or sewer reported; electricity unknown.",
       "rv_rules": "Full-time RV occupancy not verified; check zoning and deed restrictions.",
-      "notes": "Undeveloped; seller makes no assurances about future use. Verify access, flood risk and buildability. HOA and environmental constraints not independently verified.",
+      "notes": "Undeveloped; seller makes no assurances about future use. Verify access, flood risk and buildability. HOA and environmental constraints not independently verified. Advertised active Dec 18, 2026; broker reports M2 zoning, $2,202 annual taxes (2025); low priority.",
       "url": "https://www.landsearch.com/properties/61-e-green-ln-bristol-pa-19007/4866179"
     },
     {
@@ -196,7 +207,7 @@
       "utilities": "unknown",
       "utility_details": "Connections and availability unverified.",
       "rv_rules": "Marketed for weekend camping; legal RV duration, frequency, permits and covenants unverified.",
-      "notes": "Advertised active MLS 669252; recent Realtor.com area results corroborate price. Cleared wooded lot with gravel driveway, recreational use advertised, residential zoning, HOA $100/year. RV dimensions, legal access, flood and wetlands unknown. Checked Dec 14, 2026.",
+      "notes": "Advertised active MLS 669252; recent Realtor.com area results corroborate price. Cleared wooded lot with gravel driveway, recreational use advertised, residential zoning, HOA $100/year. RV dimensions, legal access, flood and wetlands unknown. Checked Dec 14, 2026. Advertised active at $25,000 rechecked Dec 18, 2026.",
       "url": "https://www.howardhanna.com/property/d47-greenway-lane-luray-va-22835-387_669252"
     }
   ]
