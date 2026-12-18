@@ -1,7 +1,7 @@
 {
   "metadata": {
     "batch": "2026-07-curated-2",
-    "updated": "2026-12-04",
+    "updated": "2026-12-18",
     "researchStatus": "Preliminary listing screen. Listing claims, zoning, flood, wetlands, access, utilities, commercial use and availability require independent verification."
   },
   "properties": [
@@ -143,77 +143,6 @@
       "links": {
         "listing": "https://www.zillow.com/homedetails/4336-Jody-Morgan-Rd-Steinhatchee-FL-32359/",
         "googleMaps": "https://www.google.com/maps/search/?api=1&query=4336+Jody+Morgan+Road+Steinhatchee+FL+32359"
-      }
-    },
-    {
-      "id": "JV-014",
-      "codename": "Twin Rivers Gateway",
-      "name": "US 90 Commercial-Approved Pine Tract",
-      "address": "Vacant NE US Highway 90",
-      "city": "Lee",
-      "state": "FL",
-      "county": "Madison",
-      "latitude": 30.42,
-      "longitude": -83.3,
-      "locationAccuracy": "Approximate US 90 marker pending parcel GIS verification",
-      "listingStatus": "Availability unverified December 4, 2026 — contact broker",
-      "researchStage": "Preliminary Screen",
-      "price": 282000,
-      "previousPrice": null,
-      "acres": 20,
-      "zoning": "AG-2 reported; county commercial-use approval advertised",
-      "waterfront": "No frontage; near Suwannee and Withlacoochee rivers and state lands",
-      "floodZone": "Advertised high and dry; independent verification required",
-      "utilities": "Unknown",
-      "verdict": "INVESTIGATE",
-      "moneyToday": "NOT YET — ONE OF THE STRONGEST LEADS",
-      "buildability": "MAYBE",
-      "score": 94,
-      "destinationScore": 93,
-      "operationsScore": 92,
-      "expansionScore": 85,
-      "summary": "Highway frontage, dual access, nearby rivers and state forest, and advertised county commercial-use approval make this the strongest business-oriented lead in the new batch. The approval document and exact permitted use must be obtained before believing the headline.",
-      "realityCheck": {
-        "confirmed": [
-          "The listing advertises 20 acres for $282,000.",
-          "More than 1,000 feet of US 90 frontage plus Mango Avenue access are reported.",
-          "AG-2 zoning, high-and-dry land and county commercial-use approval are advertised.",
-          "Twin Rivers State Forest, two rivers and Suwannee River State Park are reported within minutes."
-        ],
-        "unknowns": [
-          "What exact use did the county approve and does it run with the land?",
-          "Are commercial entrances already permitted?",
-          "What utility and wastewater systems are feasible?",
-          "How much traffic can the site realistically capture?"
-        ],
-        "dealKillers": [
-          "The commercial approval does not include the intended use.",
-          "FDOT access improvements are cost-prohibitive.",
-          "Wastewater limitations prevent a viable site count."
-        ],
-        "nextActions": [
-          "Obtain the written county commercial-use approval and parcel records.",
-          "Confirm FDOT and Mango Avenue access rights and entrance requirements.",
-          "Complete flood, soils, utilities and conceptual site-count screening."
-        ]
-      },
-      "verification": {
-        "listingReviewed": true,
-        "parcelIdentified": false,
-        "countyGisReviewed": false,
-        "zoningVerified": false,
-        "futureLandUseVerified": false,
-        "floodReviewed": false,
-        "wetlandsReviewed": false,
-        "accessVerified": false,
-        "utilitiesConfirmed": false,
-        "planningContacted": false,
-        "developmentOrderObtained": false,
-        "siteVisited": false
-      },
-      "links": {
-        "listing": "https://www.coldwellbanker.com/fl/lee/e-us-highway-90/lid-P00800000H5IsF10x076PCEDYPrdEfADtVdMB2BO",
-        "googleMaps": "https://www.google.com/maps/search/?api=1&query=Vacant+NE+US+Highway+90+Lee+FL+32059"
       }
     },
     {
