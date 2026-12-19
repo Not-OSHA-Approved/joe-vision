@@ -1,7 +1,7 @@
 {
   "metadata": {
     "batch": "2026-10-daily-hunt",
-    "updated": "2026-12-04",
+    "updated": "2026-12-19",
     "researchStatus": "Preliminary conditional screen; verify listing and permits independently."
   },
   "properties": [
@@ -244,6 +244,78 @@
       "links": {
         "listing": "https://llbb.com/properties/listing/4560-lott-rd-w-eight-mile-al--7710248/",
         "googleMaps": "https://www.google.com/maps/search/?api=1&query=4560%20Lott%20Rd%20W%20Eight%20Mile%20AL"
+      }
+    },
+    {
+      "id": "JV-026",
+      "codename": "Cedar Key Hunting Lodge",
+      "name": "30-Acre Furnished Hunting Retreat",
+      "address": "6550 SW 100th Court",
+      "city": "Cedar Key",
+      "state": "FL",
+      "county": "Levy",
+      "latitude": 29.233988,
+      "longitude": -82.938704,
+      "locationAccuracy": "Broker listing coordinates; alternate MLS marker differs; verify parcel GIS",
+      "listingStatus": "Advertised active; reviewed December 19, 2026",
+      "researchStage": "Preliminary hunting screen",
+      "price": 365000,
+      "previousPrice": null,
+      "acres": 30,
+      "zoning": "Residential reported; verify county restrictions",
+      "waterfront": "No direct waterfront reported; Gulf fishing nearby",
+      "floodZone": "Unknown; coastal flood and wetlands review required",
+      "utilities": "Well, septic and fiber reported; capacity unverified",
+      "verdict": "INVESTIGATE",
+      "moneyToday": "NOT YET",
+      "buildability": "MAYBE",
+      "score": 83,
+      "destinationScore": 90,
+      "operationsScore": 80,
+      "expansionScore": 70,
+      "summary": "Broker markets a furnished two-bedroom lodge on 30 acres near Cedar Key and hunting clubs. Potential private hunting and fishing base; commercial lodging, hunting and RV permissions unverified.",
+      "realityCheck": {
+        "confirmed": [
+          "Broker advertises active listing at $365,000 for 30 acres; MLS GC535029 corroborates price.",
+          "Seller reports furnished lodge and proximity to hunting clubs and Gulf fishing.",
+          "MLS reports dirt road, well, septic and parcel 0133100000."
+        ],
+        "unknowns": [
+          "Legal access and road condition",
+          "Habitat quality and usable acreage",
+          "Floodplain, wetlands and restrictions",
+          "Commercial hunting, lodging and RV permissions",
+          "Owner financing and utility capacity"
+        ],
+        "dealKillers": [
+          "Inadequate legal access or usable acreage",
+          "Restrictions preventing intended use",
+          "Unacceptable flood or infrastructure costs"
+        ],
+        "nextActions": [
+          "Verify parcel and access with Levy County",
+          "Inspect habitat, lodge and utilities",
+          "Obtain written use determination and financing terms"
+        ]
+      },
+      "verification": {
+        "listingReviewed": true,
+        "parcelIdentified": true,
+        "countyGisReviewed": false,
+        "zoningVerified": false,
+        "futureLandUseVerified": false,
+        "floodReviewed": false,
+        "wetlandsReviewed": false,
+        "accessVerified": false,
+        "utilitiesConfirmed": false,
+        "planningContacted": false,
+        "developmentOrderObtained": false,
+        "siteVisited": false
+      },
+      "links": {
+        "listing": "https://www.ucsmith.com/properties/fl/30-acres-cedar-key-fl-furnished-hunting-retreat-mins-to-gulf/1137633/",
+        "mls": "https://lrflorida.com/listing/mfrmls/GC535029/CEDAR-KEY-FL/6550-SW-100TH-COURT/",
+        "googleMaps": "https://www.google.com/maps/search/?api=1&query=6550+SW+100th+Court+Cedar+Key+FL"
       }
     }
   ]
