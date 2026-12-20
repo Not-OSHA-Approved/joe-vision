@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-20",
   "listings": [
     {
       "title": "Owl Bluff, Lot 20, Murphy, NC",
@@ -33,6 +33,17 @@
       "rv_rules": "RV permission, duration, frequency, permits and recorded covenants unverified.",
       "notes": "Advertised active MLS 100611665 / 437057, checked Dec 13 2026. Bear Paw Views gated subdivision, $200 annual HOA; low priority. Paved frontage but wooded steep terrain; RV access and usable pad unverified. Flood and wetlands unknown. Parcel 454200877689000. Older $14,800 listing superseded by October 21 $9,900 listing.",
       "url": "https://www.landsearch.com/properties/choctaw-ridge-trl-murphy-nc-28906/5636971"
+    },
+    {
+      "title": "45 Flat Top Trail, Murphy, NC",
+      "region": "Murphy, NC",
+      "price": 9900,
+      "acres": 1.31,
+      "utilities": "raw",
+      "utility_details": "Community water rights and nearby electricity; connections unverified; septic required.",
+      "rv_rules": "HOA/restrictions reported; legal RV occupancy, duration, frequency, permits and recorded covenants unverified.",
+      "notes": "Advertised for sale checked Dec 20, 2026. Conflicting cash prices $8,900, $9,500 and $9,900; conservative advertised $9,900 used pending seller confirmation. Owner financing offered, terms unknown. Wooded, road frontage advertised; legal access, pad, flood and wetlands unknown. Highland Creek II subdivision.",
+      "url": "https://www.homes.com/property/45-flat-top-trail-murphy-nc/k66x46tel96f5/"
     },
     {
       "title": "Forest Ridge Trail, Lot 170, Fort Valley, VA",
@@ -134,6 +145,17 @@
       "url": "https://www.realtor.com/realestateandhomes-detail/Toll-House-Rd_Maurertown_VA_22644_M96795-38399"
     },
     {
+      "title": "National Forest Access Road, Luray, VA",
+      "region": "Edinburg, VA",
+      "price": 15000,
+      "acres": 0.57,
+      "utilities": "raw",
+      "utility_details": "No water or septic; not perc tested; electricity availability unknown.",
+      "rv_rules": "Residential zoning; RV duration, frequency, permits and recorded covenants unverified.",
+      "notes": "Advertised active MLS VAPA2006344, checked Dec 20, 2026. HOA $200/year; 4WD/AWD strongly recommended, poor RV access prospect. Seller may prefer adjacent home buyer. Legal access, usable pad, flood and wetlands unknown.",
+      "url": "https://www.coldwellbankerhomes.com/va/luray/0-national-forest-access-rd/pid_70900077/"
+    },
+    {
       "title": "Alum Springs Road, Basye, VA",
       "region": "Edinburg, VA",
       "price": 17500,
@@ -183,10 +205,10 @@
       "price": 25000,
       "acres": 0.68,
       "utilities": "unknown",
-      "utility_details": "Not verified.",
+      "utility_details": "No water or sewer reported; electricity unknown.",
       "rv_rules": "Full-time RV occupancy not verified; check zoning and deed restrictions.",
-      "notes": "Undeveloped; seller makes no assurances about future use. Verify access, flood risk and buildability. HOA and environmental constraints not independently verified.",
-      "url": "https://www.landsearch.com/properties/walnut-st-morrisville-pa-19067/4866396"
+      "notes": "WARNING: Broker confirms no current access except across adjoining Britton Industries land; canal and Route 1 border parcel. Industrial zoning I; no HOA reported. Unsuitable for RV use unless lawful access and occupancy established. Advertised active $25,000, checked Dec 20, 2026. Flood/wetlands unknown.",
+      "url": "https://www.coldwellbankerhomes.com/pa/morrisville/0-walnut-st/pid_68187806/"
     },
     {
       "title": "61 E Green Lane, Bristol, PA",
