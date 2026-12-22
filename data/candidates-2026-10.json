@@ -1,7 +1,7 @@
 {
   "metadata": {
     "batch": "2026-10-daily-hunt",
-    "updated": "2026-12-20",
+    "updated": "2026-12-22",
     "researchStatus": "Preliminary conditional screen; verify listing and permits independently."
   },
   "properties": [
@@ -332,7 +332,7 @@
       "latitude": null,
       "longitude": null,
       "locationAccuracy": "Not verified; map pin withheld",
-      "listingStatus": "Prospective — previously advertised; current availability unverified",
+      "listingStatus": "Advertised active; reviewed December 22, 2026",
       "researchStage": "Prospect / preliminary screening",
       "zoning": "Unverified",
       "waterfront": "Unverified",
@@ -348,7 +348,8 @@
       "summary": "Mobile home, well, pond and hunting habitat advertised; conflicting availability reports.",
       "realityCheck": {
         "confirmed": [
-          "Previously identified prospect; price and acreage are historical advertised figures, not freshly verified."
+          "Previously identified prospect; price and acreage are historical advertised figures, not freshly verified.",
+          "Public listing reviewed December 22, 2026; advertised asking price unchanged."
         ],
         "unknowns": [
           "Mobile home, well, pond and hunting habitat advertised; conflicting availability reports.",
@@ -363,7 +364,7 @@
         ]
       },
       "verification": {
-        "listingReviewed": false,
+        "listingReviewed": true,
         "parcelIdentified": false,
         "countyGisReviewed": false,
         "zoningVerified": false,
@@ -378,7 +379,8 @@
       },
       "links": {
         "listing": "https://www.mossyoakproperties.com/property/sportsman-s-escape-216-acres-in-madison-county-fl-madison-florida/98965/",
-        "googleMaps": "https://www.google.com/maps/search/?api=1&query=8412%20SW%20Tower%20Madison%20FL"
+        "googleMaps": "https://www.google.com/maps/search/?api=1&query=8412%20SW%20Tower%20Madison%20FL",
+        "currentListing": "https://www.landsearch.com/properties/8412-sw-tower-madison-fl-32340/5044205"
       }
     },
     {
@@ -395,7 +397,7 @@
       "latitude": null,
       "longitude": null,
       "locationAccuracy": "Not verified; map pin withheld",
-      "listingStatus": "Prospective — previously advertised; current availability unverified",
+      "listingStatus": "Advertised active; reviewed December 22, 2026",
       "researchStage": "Prospect / preliminary screening",
       "zoning": "Unverified",
       "waterfront": "Unverified",
@@ -411,7 +413,8 @@
       "summary": "Woodland, deer and turkey habitat; no installed utilities reported; reported Zone A flood risk. Check overlap with Sportsman's Escape.",
       "realityCheck": {
         "confirmed": [
-          "Previously identified prospect; price and acreage are historical advertised figures, not freshly verified."
+          "Previously identified prospect; price and acreage are historical advertised figures, not freshly verified.",
+          "Public listing reviewed December 22, 2026; advertised asking price unchanged."
         ],
         "unknowns": [
           "Woodland, deer and turkey habitat; no installed utilities reported; reported Zone A flood risk. Check overlap with Sportsman's Escape.",
@@ -426,7 +429,7 @@
         ]
       },
       "verification": {
-        "listingReviewed": false,
+        "listingReviewed": true,
         "parcelIdentified": false,
         "countyGisReviewed": false,
         "zoningVerified": false,
@@ -441,7 +444,8 @@
       },
       "links": {
         "listing": "https://www.landsearch.com/properties/sw-tower-rd-madison-fl-32340/5445491",
-        "googleMaps": "https://www.google.com/maps/search/?api=1&query=SW%20Tower%20Road%20Madison%20FL"
+        "googleMaps": "https://www.google.com/maps/search/?api=1&query=SW%20Tower%20Road%20Madison%20FL",
+        "currentListing": "https://www.realtor.com/realestateandhomes-detail/SW-Tower-Rd_Madison_FL_32340_M98608-37035"
       }
     },
     {
@@ -458,7 +462,7 @@
       "latitude": null,
       "longitude": null,
       "locationAccuracy": "Not verified; map pin withheld",
-      "listingStatus": "Prospective — previously advertised; current availability unverified",
+      "listingStatus": "Advertised active; reviewed December 22, 2026",
       "researchStage": "Prospect / preliminary screening",
       "zoning": "Unverified",
       "waterfront": "Unverified",
@@ -474,7 +478,8 @@
       "summary": "Well, cleared acreage and partial commercial approval advertised; verify parcel overlap with former JV-014.",
       "realityCheck": {
         "confirmed": [
-          "Previously identified prospect; price and acreage are historical advertised figures, not freshly verified."
+          "Previously identified prospect; price and acreage are historical advertised figures, not freshly verified.",
+          "Public listing reviewed December 22, 2026; advertised asking price unchanged."
         ],
         "unknowns": [
           "Well, cleared acreage and partial commercial approval advertised; verify parcel overlap with former JV-014.",
@@ -489,7 +494,7 @@
         ]
       },
       "verification": {
-        "listingReviewed": false,
+        "listingReviewed": true,
         "parcelIdentified": false,
         "countyGisReviewed": false,
         "zoningVerified": false,
@@ -504,7 +509,8 @@
       },
       "links": {
         "listing": "https://www.coldwellbanker.com/fl/lee/vacant-northeast-mango-avenue/lid-P00800000HFrG3oh29mlyIDTVURCVfW6igq0FUkk",
-        "googleMaps": "https://www.google.com/maps/search/?api=1&query=NE%20Mango%20Avenue%20Lee%20FL"
+        "googleMaps": "https://www.google.com/maps/search/?api=1&query=NE%20Mango%20Avenue%20Lee%20FL",
+        "currentListing": "https://www.landsearch.com/properties/ne-mango-ave-lee-fl-32059/5242131"
       }
     },
     {
@@ -757,6 +763,69 @@
       "links": {
         "listing": "https://www.landbrokermls.com/property/828792102/taylor-county-adventure-camp",
         "googleMaps": "https://www.google.com/maps/search/?api=1&query=15629%20Sea%20Grass%20Drive%20Perry%20FL"
+      }
+    },
+    {
+      "id": "JV-034",
+      "codename": "Tiger Island Tract 99",
+      "name": "Tiger Island 40-Acre Hunting Tract",
+      "address": "Tract 99 SW CR-347",
+      "city": "Chiefland",
+      "state": "FL",
+      "county": "Levy",
+      "price": 175000,
+      "acres": 40.28,
+      "previousPrice": 225000,
+      "latitude": 29.301919,
+      "longitude": -83.029136,
+      "locationAccuracy": "Broker listing coordinates; parcel GIS unverified",
+      "listingStatus": "Advertised active; reviewed December 22, 2026",
+      "researchStage": "Prospect / preliminary screening",
+      "zoning": "FRR reported by MLS",
+      "waterfront": "Pond reported",
+      "floodZone": "AE reported; verify usable uplands",
+      "utilities": "No water or sewer reported",
+      "verdict": "INVESTIGATE — PROSPECT",
+      "moneyToday": "NOT YET",
+      "buildability": "UNKNOWN",
+      "score": 76,
+      "destinationScore": 80,
+      "operationsScore": 45,
+      "expansionScore": 75,
+      "summary": "Private sporting community tract with reported deer, turkey and hog habitat. $300 annual POA for roads and gates. Separate from Tract 100; commercial uses unverified.",
+      "realityCheck": {
+        "confirmed": [
+          "Broker MLS GC539830 advertises $175,000 and 40.28 acres; older marketing page still shows $225,000.",
+          "MLS reports parcel 1988500000, FRR zoning, pond and $300 annual POA."
+        ],
+        "unknowns": [
+          "Legal access, flood extent, habitat, POA restrictions, utilities, financing and commercial use"
+        ],
+        "dealKillers": [
+          "Restrictions or insufficient usable uplands"
+        ],
+        "nextActions": [
+          "Obtain POA covenants, survey and county use determination"
+        ]
+      },
+      "verification": {
+        "listingReviewed": true,
+        "parcelIdentified": true,
+        "countyGisReviewed": false,
+        "zoningVerified": false,
+        "futureLandUseVerified": false,
+        "floodReviewed": false,
+        "wetlandsReviewed": false,
+        "accessVerified": false,
+        "utilitiesConfirmed": false,
+        "planningContacted": false,
+        "developmentOrderObtained": false,
+        "siteVisited": false
+      },
+      "links": {
+        "listing": "https://ucsmith.com/home/for-sale/chiefland-fl/tract-99-sw-cr-347/54109693",
+        "alternate": "https://www.realtor.com/realestateandhomes-detail/Tract-99-Sw-Cr-347_Chiefland_FL_32644_M94145-53000",
+        "googleMaps": "https://www.google.com/maps/search/?api=1&query=29.301919,-83.029136"
       }
     }
   ]
