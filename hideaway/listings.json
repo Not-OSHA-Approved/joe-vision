@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20",
+  "updated": "2026-12-24",
   "listings": [
     {
       "title": "Owl Bluff, Lot 20, Murphy, NC",
@@ -44,6 +44,17 @@
       "rv_rules": "HOA/restrictions reported; legal RV occupancy, duration, frequency, permits and recorded covenants unverified.",
       "notes": "Advertised for sale checked Dec 20, 2026. Conflicting cash prices $8,900, $9,500 and $9,900; conservative advertised $9,900 used pending seller confirmation. Owner financing offered, terms unknown. Wooded, road frontage advertised; legal access, pad, flood and wetlands unknown. Highland Creek II subdivision.",
       "url": "https://www.homes.com/property/45-flat-top-trail-murphy-nc/k66x46tel96f5/"
+    },
+    {
+      "title": "Scenic Vista Drive, Lots 1–2, Murphy, NC",
+      "region": "Murphy, NC",
+      "price": 9900,
+      "acres": 1.39,
+      "utilities": "raw",
+      "utility_details": "Electricity available; installed connections, water and septic unverified.",
+      "rv_rules": "RV permission, duration, frequency, permits and recorded covenants unverified.",
+      "notes": "Advertised active MLS 100608275, updated Dec 12, checked Dec 24 2026. Wolf Mountain Estates gated community, HOA $700/year; steep wooded terrain, low priority. Parcel 451000488353000; confirm combined lots and legal RV access. Third-party flood score 1/10; FEMA and wetlands unknown.",
+      "url": "https://www.redfin.com/NC/Murphy/Lot-1-2-Scenic-Vista-Dr-28906/home/206109685"
     },
     {
       "title": "Forest Ridge Trail, Lot 170, Fort Valley, VA",
@@ -99,6 +110,17 @@
       "rv_rules": "Seller reports no county zoning outside city limits and no HOA or covenants found; RV occupancy still unverified.",
       "notes": "Active seller listing. Paved frontage but raised bank blocks vehicle entry; excavation required. Sloped lot, neighbors on both sides and power easement. Confirm access and environmental constraints.",
       "url": "https://scoutlandgroup.com/property/0-87-acres-in-cherokee-county-nc-wooded-lot-power-at-the-road/"
+    },
+    {
+      "title": "Jitterbug Lane, Lot 62, Murphy, NC",
+      "region": "Murphy, NC",
+      "price": 12000,
+      "acres": 1.14,
+      "utilities": "raw",
+      "utility_details": "Water available and underground utilities advertised; connections unverified; no sewer indicated.",
+      "rv_rules": "Single-family zoning advertised; RV permission, duration, frequency, permits and recorded covenants unknown.",
+      "notes": "Advertised for sale MLS 98543754, checked Dec 24 2026; Nov 10 update and broker show $12,000, older feeds $17,000. Gated Ivy Bend, paved roads, mixed terrain; HOA fee, legal RV access, pad, flood and wetlands unknown. Parcel 454003012079000.",
+      "url": "https://www.redfin.com/NC/Murphy/62-Jitterbug-Ln-28906/home/178451685"
     },
     {
       "title": "Darwin Drive, Luray, VA",
