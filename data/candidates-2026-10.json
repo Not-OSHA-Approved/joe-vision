@@ -1,7 +1,7 @@
 {
   "metadata": {
     "batch": "2026-10-daily-hunt",
-    "updated": "2026-12-22",
+    "updated": "2026-12-25",
     "researchStatus": "Preliminary conditional screen; verify listing and permits independently."
   },
   "properties": [
@@ -826,6 +826,396 @@
         "listing": "https://ucsmith.com/home/for-sale/chiefland-fl/tract-99-sw-cr-347/54109693",
         "alternate": "https://www.realtor.com/realestateandhomes-detail/Tract-99-Sw-Cr-347_Chiefland_FL_32644_M94145-53000",
         "googleMaps": "https://www.google.com/maps/search/?api=1&query=29.301919,-83.029136"
+      }
+    },
+    {
+      "id": "JV-035",
+      "codename": "Caryville Hunting Retreat",
+      "name": "Caryville Hunting Retreat",
+      "address": "1102 Jessica Lane",
+      "city": "Caryville",
+      "state": "FL",
+      "county": "Washington",
+      "price": 399900,
+      "acres": 62.07,
+      "previousPrice": null,
+      "latitude": null,
+      "longitude": null,
+      "locationAccuracy": "Parcel coordinates not verified; map pin withheld",
+      "listingStatus": "Advertised for sale; listing reviewed December 25, 2026",
+      "researchStage": "Prospect / preliminary screening — scores are estimates",
+      "zoning": "Unverified; confirm intended use with county",
+      "waterfront": "Seasonal ponds and lowland reported",
+      "floodZone": "Unverified; flood and wetlands review required",
+      "utilities": "Power, well, kitchen and shower reported; septic unverified",
+      "verdict": "INVESTIGATE — PROSPECT",
+      "moneyToday": "NOT YET",
+      "buildability": "UNKNOWN",
+      "score": 80,
+      "destinationScore": 80,
+      "operationsScore": 78,
+      "expansionScore": 75,
+      "summary": "Improved hunting tract with approximately 1,440-square-foot Quonset building, pole barn, trails and food plots near I-10.",
+      "realityCheck": {
+        "confirmed": [
+          "Public listing advertises 62.07 acres at $399,900; checked December 25, 2026.",
+          "Improvements are seller/MLS claims, not independently verified."
+        ],
+        "unknowns": [
+          "Confirm western Panhandle location fits the search and evaluate lowland buildability.",
+          "Exact parcel boundaries, recorded access, legal use, utility capacity, flood/wetlands, financing and availability."
+        ],
+        "dealKillers": [
+          "Prohibited intended use, inadequate access or insufficient usable uplands."
+        ],
+        "nextActions": [
+          "Confirm availability, parcel IDs and details with broker.",
+          "Check county GIS, access, flood and land-use restrictions.",
+          "Verify infrastructure and costs in person."
+        ]
+      },
+      "verification": {
+        "listingReviewed": true,
+        "parcelIdentified": false,
+        "countyGisReviewed": false,
+        "zoningVerified": false,
+        "futureLandUseVerified": false,
+        "floodReviewed": false,
+        "wetlandsReviewed": false,
+        "accessVerified": false,
+        "utilitiesConfirmed": false,
+        "planningContacted": false,
+        "developmentOrderObtained": false,
+        "siteVisited": false
+      },
+      "links": {
+        "listing": "https://nationalland.com/listing/caryville-homesite-hunting-tract",
+        "googleMaps": "https://www.google.com/maps/search/?api=1&query=1102%20Jessica%20Lane%20Caryville%20FL"
+      }
+    },
+    {
+      "id": "JV-036",
+      "codename": "Max Road Hunting Camp",
+      "name": "Max Road Hunting Camp",
+      "address": "Max Road",
+      "city": "Perry",
+      "state": "FL",
+      "county": "Taylor",
+      "price": 305000,
+      "acres": 120,
+      "previousPrice": null,
+      "latitude": null,
+      "longitude": null,
+      "locationAccuracy": "Parcel coordinates not verified; map pin withheld",
+      "listingStatus": "Advertised for sale; listing reviewed December 25, 2026",
+      "researchStage": "Prospect / preliminary screening — scores are estimates",
+      "zoning": "Unverified; confirm intended use with county",
+      "waterfront": "Constructed pond reported",
+      "floodZone": "Unverified; flood and wetlands review required",
+      "utilities": "Off-grid; distant grid power and stored water reported",
+      "verdict": "INVESTIGATE — PROSPECT",
+      "moneyToday": "NOT YET",
+      "buildability": "UNKNOWN",
+      "score": 75,
+      "destinationScore": 87,
+      "operationsScore": 40,
+      "expansionScore": 70,
+      "summary": "Remote hunting tract with two sheltered campers, storage containers, trails and food plots. Grid electricity reportedly about 17 miles away.",
+      "realityCheck": {
+        "confirmed": [
+          "Public listing advertises 120 acres at $305,000; checked December 25, 2026.",
+          "Improvements are seller/MLS claims, not independently verified."
+        ],
+        "unknowns": [
+          "MLS 128798: verify legal access, seasonal road conditions and independent water supply.",
+          "Exact parcel boundaries, recorded access, legal use, utility capacity, flood/wetlands, financing and availability."
+        ],
+        "dealKillers": [
+          "Prohibited intended use, inadequate access or insufficient usable uplands."
+        ],
+        "nextActions": [
+          "Confirm availability, parcel IDs and details with broker.",
+          "Check county GIS, access, flood and land-use restrictions.",
+          "Verify infrastructure and costs in person."
+        ]
+      },
+      "verification": {
+        "listingReviewed": true,
+        "parcelIdentified": false,
+        "countyGisReviewed": false,
+        "zoningVerified": false,
+        "futureLandUseVerified": false,
+        "floodReviewed": false,
+        "wetlandsReviewed": false,
+        "accessVerified": false,
+        "utilitiesConfirmed": false,
+        "planningContacted": false,
+        "developmentOrderObtained": false,
+        "siteVisited": false
+      },
+      "links": {
+        "listing": "https://www.realtor.com/realestateandhomes-detail/Perry_FL_32347_M93675-39997",
+        "googleMaps": "https://www.google.com/maps/search/?api=1&query=Max%20Road%20Perry%20FL"
+      }
+    },
+    {
+      "id": "JV-037",
+      "codename": "Taylor County Hunting Camp",
+      "name": "Taylor County Hunting Camp",
+      "address": "TBD Florida Power Easement Road",
+      "city": "Perry",
+      "state": "FL",
+      "county": "Taylor",
+      "price": 95000,
+      "acres": 15.05,
+      "previousPrice": null,
+      "latitude": null,
+      "longitude": null,
+      "locationAccuracy": "Parcel coordinates not verified; map pin withheld",
+      "listingStatus": "Under contract per broker; checked December 25, 2026; monitor for return to market",
+      "researchStage": "Prospect / preliminary screening — scores are estimates",
+      "zoning": "Unverified; confirm intended use with county",
+      "waterfront": "Unverified",
+      "floodZone": "Unverified; flood and wetlands review required",
+      "utilities": "Electric service and 30-amp RV connection reported; well and septic needed",
+      "verdict": "INVESTIGATE — PROSPECT",
+      "moneyToday": "NOT YET",
+      "buildability": "UNKNOWN",
+      "score": 60,
+      "destinationScore": 70,
+      "operationsScore": 48,
+      "expansionScore": 40,
+      "summary": "Three approximately five-acre parcels with trails and RV electrical connection; rugged private road and power easement. Broker now displays under contract.",
+      "realityCheck": {
+        "confirmed": [
+          "Public listing advertises 15.05 acres at $95,000; checked December 25, 2026.",
+          "Broker status: under contract."
+        ],
+        "unknowns": [
+          "MLS 127937: confirm contract status, legal access, power easement restrictions and buildable acreage.",
+          "Exact parcel boundaries, recorded access, legal use, utility capacity, flood/wetlands, financing and availability."
+        ],
+        "dealKillers": [
+          "Prohibited intended use, inadequate access or insufficient usable uplands."
+        ],
+        "nextActions": [
+          "Confirm availability, parcel IDs and details with broker.",
+          "Check county GIS, access, flood and land-use restrictions.",
+          "Verify infrastructure and costs in person."
+        ]
+      },
+      "verification": {
+        "listingReviewed": true,
+        "parcelIdentified": false,
+        "countyGisReviewed": false,
+        "zoningVerified": false,
+        "futureLandUseVerified": false,
+        "floodReviewed": false,
+        "wetlandsReviewed": false,
+        "accessVerified": false,
+        "utilitiesConfirmed": false,
+        "planningContacted": false,
+        "developmentOrderObtained": false,
+        "siteVisited": false
+      },
+      "links": {
+        "listing": "https://www.mossyoakproperties.com/property/taylor-county-15-acres-taylor-florida/87176/",
+        "googleMaps": "https://www.google.com/maps/search/?api=1&query=TBD%20Florida%20Power%20Easement%20Road%20Perry%20FL"
+      }
+    },
+    {
+      "id": "JV-038",
+      "codename": "Rock Island Road Hunting Camp",
+      "name": "Rock Island Road Hunting Camp",
+      "address": "Rock Island Road (MLS 131779)",
+      "city": "Perry",
+      "state": "FL",
+      "county": "Taylor",
+      "price": 250000,
+      "acres": 45.32,
+      "previousPrice": null,
+      "latitude": null,
+      "longitude": null,
+      "locationAccuracy": "Parcel coordinates not verified; map pin withheld",
+      "listingStatus": "Advertised for sale; listing reviewed December 25, 2026",
+      "researchStage": "Prospect / preliminary screening — scores are estimates",
+      "zoning": "Unverified; confirm intended use with county",
+      "waterfront": "Unverified",
+      "floodZone": "Unverified; flood and wetlands review required",
+      "utilities": "Well, septic, solar and generators reported",
+      "verdict": "INVESTIGATE — PROSPECT",
+      "moneyToday": "NOT YET",
+      "buildability": "UNKNOWN",
+      "score": 75,
+      "destinationScore": 83,
+      "operationsScore": 60,
+      "expansionScore": 65,
+      "summary": "Established camp with approximately 600 square feet of living space, guest camper, storage and reported off-grid utilities.",
+      "realityCheck": {
+        "confirmed": [
+          "Public listing advertises 45.32 acres at $250,000; checked December 25, 2026.",
+          "Improvements are seller/MLS claims, not independently verified."
+        ],
+        "unknowns": [
+          "Compare parcel IDs and surveys against JV-040, 40.01-acre Rock Island listing; possible overlap unverified.",
+          "Exact parcel boundaries, recorded access, legal use, utility capacity, flood/wetlands, financing and availability."
+        ],
+        "dealKillers": [
+          "Prohibited intended use, inadequate access or insufficient usable uplands."
+        ],
+        "nextActions": [
+          "Confirm availability, parcel IDs and details with broker.",
+          "Check county GIS, access, flood and land-use restrictions.",
+          "Verify infrastructure and costs in person."
+        ]
+      },
+      "verification": {
+        "listingReviewed": true,
+        "parcelIdentified": false,
+        "countyGisReviewed": false,
+        "zoningVerified": false,
+        "futureLandUseVerified": false,
+        "floodReviewed": false,
+        "wetlandsReviewed": false,
+        "accessVerified": false,
+        "utilitiesConfirmed": false,
+        "planningContacted": false,
+        "developmentOrderObtained": false,
+        "siteVisited": false
+      },
+      "links": {
+        "listing": "https://www.coldwellbanker.com/fl/perry/rock-is/lid-P00800000HCEM436OUb2lfkyKPT7hdr44TbmAoxo",
+        "googleMaps": "https://www.google.com/maps/search/?api=1&query=Rock%20Island%20Road%20Perry%20FL"
+      }
+    },
+    {
+      "id": "JV-039",
+      "codename": "Holly Road Hunting Camp",
+      "name": "Holly Road Hunting Camp",
+      "address": "Holly Road",
+      "city": "Perry",
+      "state": "FL",
+      "county": "Taylor",
+      "price": 450000,
+      "acres": 100,
+      "previousPrice": null,
+      "latitude": null,
+      "longitude": null,
+      "locationAccuracy": "Parcel coordinates not verified; map pin withheld",
+      "listingStatus": "Advertised for sale; listing reviewed December 25, 2026",
+      "researchStage": "Prospect / preliminary screening — scores are estimates",
+      "zoning": "Unverified; confirm intended use with county",
+      "waterfront": "Ponds and canals reported",
+      "floodZone": "Unverified; flood and wetlands review required",
+      "utilities": "Solar, batteries and generator reported; water/septic capacity unverified",
+      "verdict": "INVESTIGATE — PROSPECT",
+      "moneyToday": "NOT YET",
+      "buildability": "UNKNOWN",
+      "score": 83,
+      "destinationScore": 88,
+      "operationsScore": 68,
+      "expansionScore": 80,
+      "summary": "Improved 100-acre camp with roughly 2,400-square-foot steel structure, screened porch, covered parking, enclosed garage and water features.",
+      "realityCheck": {
+        "confirmed": [
+          "Public listing advertises 100 acres at $450,000; checked December 25, 2026.",
+          "Improvements are seller/MLS claims, not independently verified."
+        ],
+        "unknowns": [
+          "MLS 134540 updated December 23; confirm improvements conveyed, road access and usable uplands.",
+          "Exact parcel boundaries, recorded access, legal use, utility capacity, flood/wetlands, financing and availability."
+        ],
+        "dealKillers": [
+          "Prohibited intended use, inadequate access or insufficient usable uplands."
+        ],
+        "nextActions": [
+          "Confirm availability, parcel IDs and details with broker.",
+          "Check county GIS, access, flood and land-use restrictions.",
+          "Verify infrastructure and costs in person."
+        ]
+      },
+      "verification": {
+        "listingReviewed": true,
+        "parcelIdentified": false,
+        "countyGisReviewed": false,
+        "zoningVerified": false,
+        "futureLandUseVerified": false,
+        "floodReviewed": false,
+        "wetlandsReviewed": false,
+        "accessVerified": false,
+        "utilitiesConfirmed": false,
+        "planningContacted": false,
+        "developmentOrderObtained": false,
+        "siteVisited": false
+      },
+      "links": {
+        "listing": "https://www.coldwellbanker.com/fl/perry/holly-rd/lid-P00800000HMNcUQ2NTj0KZwY83GQRj2ID5BGwfJl",
+        "googleMaps": "https://www.google.com/maps/search/?api=1&query=Holly%20Road%20Perry%20FL"
+      }
+    },
+    {
+      "id": "JV-040",
+      "codename": "Rock Island Road Retreat",
+      "name": "Rock Island Road Retreat",
+      "address": "TBD Rock Island Road (MLS 133764)",
+      "city": "Perry",
+      "state": "FL",
+      "county": "Taylor",
+      "price": 189900,
+      "acres": 40.01,
+      "previousPrice": null,
+      "latitude": null,
+      "longitude": null,
+      "locationAccuracy": "Parcel coordinates not verified; map pin withheld",
+      "listingStatus": "Advertised for sale; listing reviewed December 25, 2026",
+      "researchStage": "Prospect / preliminary screening — scores are estimates",
+      "zoning": "Unverified; confirm intended use with county",
+      "waterfront": "Unverified",
+      "floodZone": "Zone A reported; verify extent and campsite elevation",
+      "utilities": "Travel trailer, carport, well and septic reported; electricity availability reported",
+      "verdict": "INVESTIGATE — PROSPECT",
+      "moneyToday": "NOT YET",
+      "buildability": "UNKNOWN",
+      "score": 65,
+      "destinationScore": 78,
+      "operationsScore": 48,
+      "expansionScore": 50,
+      "summary": "Remote hunting camp with camper and utility improvements. Four-wheel drive recommended; access from pavement may take up to 40 minutes.",
+      "realityCheck": {
+        "confirmed": [
+          "Public listing advertises 40.01 acres at $189,900; checked December 25, 2026.",
+          "Improvements are seller/MLS claims, not independently verified."
+        ],
+        "unknowns": [
+          "Compare parcel IDs and surveys against JV-038, 45.32-acre Rock Island listing; possible overlap unverified. Confirm flood exposure and safe access.",
+          "Exact parcel boundaries, recorded access, legal use, utility capacity, flood/wetlands, financing and availability."
+        ],
+        "dealKillers": [
+          "Prohibited intended use, inadequate access or insufficient usable uplands."
+        ],
+        "nextActions": [
+          "Confirm availability, parcel IDs and details with broker.",
+          "Check county GIS, access, flood and land-use restrictions.",
+          "Verify infrastructure and costs in person."
+        ]
+      },
+      "verification": {
+        "listingReviewed": true,
+        "parcelIdentified": false,
+        "countyGisReviewed": false,
+        "zoningVerified": false,
+        "futureLandUseVerified": false,
+        "floodReviewed": false,
+        "wetlandsReviewed": false,
+        "accessVerified": false,
+        "utilitiesConfirmed": false,
+        "planningContacted": false,
+        "developmentOrderObtained": false,
+        "siteVisited": false
+      },
+      "links": {
+        "listing": "https://www.redfin.com/FL/Perry/TBD-Rock-Island-RD-32348/home/206635053",
+        "googleMaps": "https://www.google.com/maps/search/?api=1&query=TBD%20Rock%20Island%20Road%20Perry%20FL"
       }
     }
   ]
